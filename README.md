@@ -29,7 +29,7 @@ For me, programming is not just about writing code: it's about growing professio
 | Area | Stack |
 | --- | --- |
 | **Frontend** | React · Vue · TypeScript · JavaScript · HTML · CSS |
-| **Backend** | Node.js · Express |
+| **Backend** | Node.js · Express · Go |
 | **Databases** | MongoDB |
 | **Exploring** | GraphQL |
 
@@ -38,13 +38,6 @@ For me, programming is not just about writing code: it's about growing professio
 - 🚀 My small but mighty projects
 - 📝 Code tests I've done for different companies
 - 🎨 Portfolios built with different technologies like Vue, React and more
-
-## 📊 GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Andresws12&show_icons=true&theme=tokyonight&hide_border=true" alt="Andres Hernandez GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andresws12&langs_count=8&theme=tokyonight&layout=compact&hide_border=true" alt="Andres Hernandez top languages" height="165" />
-</p>
 
 ## 📬 Let's talk
 
